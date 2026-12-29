@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Detachable Ropeways for Ski-E-O!</title>
+<meta name="claude:search" content="Website for Detachable Ropeways, a free fan-made mod that adds 15 chairlifts and gondolas to the game Ski-E-O! It shows every lift with a picture and its key figures, explains how to install the mod, and answers common questions. White and red with screenshots of the lifts in the game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free mod for Ski-E-O! with 15 detachable chairlifts and gondolas, modelled in detail.">
+<meta property="og:title" content="Detachable Ropeways for Ski-E-O!">
+<meta property="og:description" content="15 detachable chairlifts and gondolas for your ski resort.">
+<meta property="og:image" content="img/slope.jpg">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#lifts">Skip to the lifts</a>
+<header>
+  <a class="logo" href="#top">Detachable Ropeways</a>
+  <nav aria-label="Main"><a href="#lifts">Lifts</a><a href="#features">Features</a><a href="#install">Install</a><a href="#help">Help</a></nav>
+  <div class="rope" aria-hidden="true"><svg id="chair" viewBox="0 0 44 50" width="44" height="50"><path d="M22 0v13M8 13h28M8 13v22M36 13v22M5 30h34M5 37h34" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="M22 0v13M8 13h28M8 13v22M36 13v22" fill="none" stroke="#23282d" stroke-width="2.6" stroke-linecap="round"/><path d="M6 27h32v6H6z" fill="#b3151b"/><path d="M5 34h34v5H5z" fill="#23282d"/><path d="M13 39v7M22 39v7M31 39v7" stroke="#23282d" stroke-width="2"/></svg></div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="words">
+    <h1>Fifteen new ropeways for your resort</h1>
+    <p>Detachable Ropeways is a free mod for Ski-E-O! It adds chairlifts and gondolas modelled after real ones in the Alps, from a four-seater to a 3S.</p>
+    <p class="act"><a class="btn" href="#install">Install the mod</a><a class="txt" href="#lifts">See all lifts</a></p>
+    <p class="ver">Version 0.13.0 for game build CL10101, Windows<br><b>Pending review.</b> The mod manager currently has version 0.2.3.</p>
+  </div>
+  <img src="img/slope.jpg" width="2200" height="1238" alt="The Zinsbergbahn in the game: two black eight-seat chairs in front of a tower, white cabins further up and skiers on the slope below">
+</section>
+
+<section class="board" id="lifts">
+  <div class="in">
+    <h2>The lifts</h2>
+    <p class="lead">Pick one to see it up close. Prices are in game money.</p>
+    <div class="two">
+      <figure class="stage" aria-live="polite">
+        <img id="pic" src="img/eight_black.jpg" width="1200" height="900" alt="8 CLD/B Aualmbahn">
+        <figcaption><h3 id="nam">8 CLD/B Aualmbahn</h3><p id="tex">Black bench with red accents. Guests step onto a conveyor belt from the side and the chair turns in to meet them.</p>
+          <dl><div><dt>Carries</dt><dd id="sea">8 seats, bubble</dd></div><div><dt>Speed</dt><dd id="spe">6.0 m/s</dd></div><div><dt>Price</dt><dd id="pri">1,400,000</dd></div><div><dt>Unlocks at</dt><dd id="unl">Prestigious Destination</dd></div></dl></figcaption>
+      </figure>
+      <div class="list" id="list"><h3>Chairlifts</h3><ul><li><button type="button" data-i="eight_black" data-n="8 CLD/B Aualmbahn" data-s="8 seats, bubble" data-v="6.0 m/s" data-p="1,400,000" data-u="Prestigious Destination" data-t="Black bench with red accents. Guests step onto a conveyor belt from the side and the chair turns in to meet them." aria-pressed="true"><b>8 CLD/B Aualmbahn</b><span>8 seats, bubble</span><em class="new">New model</em></button></li><li><button type="button" data-i="eight_blackleft" data-n="8 CLD/B" data-s="8 seats, bubble" data-v="6.0 m/s" data-p="1,400,000" data-u="Prestigious Destination" data-t="The same lift as the Aualmbahn, mirrored. It runs counterclockwise, so you can put the queue on the other side." aria-pressed="false"><b>8 CLD/B</b><span>8 seats, bubble</span><em class="new">New model</em></button></li><li><button type="button" data-i="eight_bubble" data-n="8 CLD/B Osthangbahn" data-s="8 seats, bubble" data-v="6.0 m/s" data-p="1,400,000" data-u="Prestigious Destination" data-t="Blue and yellow benches under a clear bubble, and a white station. Guests board from the side, the lift runs counterclockwise." aria-pressed="false"><b>8 CLD/B Osthangbahn</b><span>8 seats, bubble</span><em class="new">New model</em></button></li><li><button type="button" data-i="eight_open" data-n="8 CLD Osthangbahn" data-s="8 seats" data-v="6.0 m/s" data-p="1,202,000" data-u="Elite Resort" data-t="The open version of the Osthangbahn, without bubbles and with a shorter station." aria-pressed="false"><b>8 CLD Osthangbahn</b><span>8 seats</span><em class="new">New model</em></button></li><li><button type="button" data-i="eight_night" data-n="8SK" data-s="8 seats" data-v="6.0 m/s" data-p="1,202,000" data-u="Elite Resort" data-t="All black, with closed black stations." aria-pressed="false"><b>8SK</b><span>8 seats</span><em class="old">Rework coming</em></button></li><li><button type="button" data-i="six_bubble" data-n="6 CLD/B" data-s="6 seats, bubble" data-v="6.0 m/s" data-p="1,400,000" data-u="Prestigious Destination" data-t="Single black seats with blue accents and long blue glass stations." aria-pressed="false"><b>6 CLD/B</b><span>6 seats, bubble</span><em class="new">New model</em></button></li><li><button type="button" data-i="six_open" data-n="6 CLD" data-s="6 seats" data-v="6.0 m/s" data-p="1,202,000" data-u="Elite Resort" data-t="The open version, with shorter stations that fit into tighter spots." aria-pressed="false"><b>6 CLD</b><span>6 seats</span><em class="new">New model</em></button></li><li><button type="button" data-i="six_night" data-n="6SK" data-s="6 seats" data-v="6.0 m/s" data-p="1,202,000" data-u="Elite Resort" data-t="The smaller black lift, a good match for the 8SK." aria-pressed="false"><b>6SK</b><span>6 seats</span><em class="old">Rework coming</em></button></li><li><button type="button" data-i="four_bubble" data-n="4 CLD/B" data-s="4 seats, bubble" data-v="5.0 m/s" data-p="260,000" data-u="Powder Mecca" data-t="Green shells, dark seats and a smoked bubble. The short white station is open in the middle, so you can see the yellow wheel turn. The cheapest lift with bubbles." aria-pressed="false"><b>4 CLD/B</b><span>4 seats, bubble</span><em class="new">New model</em></button></li><li><button type="button" data-i="four_open" data-n="4 CLD" data-s="4 seats" data-v="5.0 m/s" data-p="220,000" data-u="Destination Resort" data-t="The open version with the same short station. The cheapest lift in the mod." aria-pressed="false"><b>4 CLD</b><span>4 seats</span><em class="new">New model</em></button></li></ul><h3>Gondolas and combined lifts</h3><ul><li><button type="button" data-i="combi" data-n="8 CGD Zinsbergbahn" data-s="10-seat cabin, then three 8-seat chairs" data-v="6.0 m/s" data-p="3,500,000" data-u="World Class" data-t="Cabins and chairs on one rope. Chairs load from a conveyor belt, cabins open their doors at a platform behind it. The cabin has 10 seats, but only 8 guests ever get in." aria-pressed="false"><b>8 CGD Zinsbergbahn</b><span>10-seat cabin, then three 8-seat chairs</span><em class="new">New model</em></button></li><li><button type="button" data-i="ten_wood" data-n="10 EUB Planaibahn" data-s="10-seat cabins" data-v="7.0 m/s" data-p="4,024,000" data-u="World Class" data-t="Black cabins with a yellow mountain ridge, dark glass stations with a raised platform and a wood-clad top station." aria-pressed="false"><b>10 EUB Planaibahn</b><span>10-seat cabins</span><em class="new">New model</em></button></li><li><button type="button" data-i="ten_white" data-n="10 EUB Hochbrixenbahn" data-s="10-seat cabins" data-v="7.0 m/s" data-p="4,024,000" data-u="World Class" data-t="The white one: white cabins and long white glass stations." aria-pressed="false"><b>10 EUB Hochbrixenbahn</b><span>10-seat cabins</span><em class="new">New model</em></button></li><li><button type="button" data-i="ten_panorama" data-n="10 EUB Hartkaiserbahn" data-s="10-seat cabins" data-v="7.0 m/s" data-p="4,024,000" data-u="World Class" data-t="Black panoramic cabins. The glass station rises out of a modern building." aria-pressed="false"><b>10 EUB Hartkaiserbahn</b><span>10-seat cabins</span><em class="old">Rework coming</em></button></li><li><button type="button" data-i="3s" data-n="3S" data-s="Large cabins, three ropes" data-v="8.5 m/s" data-p="5,000,000" data-u="Iconic Destination" data-t="Two track ropes carry the cabins and a third one pulls them. Towers up to 80 m tall for very long spans." aria-pressed="false"><b>3S</b><span>Large cabins, three ropes</span><em class="old">Rework coming</em></button></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="feat" id="features">
+  <div class="in">
+    <h2>What they can do</h2>
+    <div class="pair">
+      <img src="img/station.jpg" width="1600" height="900" loading="lazy" alt="Black eight-seat chairs gliding through a station, with open green gates in front of the conveyor belt">
+      <div><h3>Slow in the station, fast on the line</h3><p>Chairs and cabins let go of the rope, glide through the station at walking pace and speed up again on the way out. Gates open for the next chair, conveyor belts carry guests to it, and cabin doors open at the platform.</p></div>
+    </div>
+    <div class="pair flip">
+      <img src="img/bubbles.jpg" width="1204" height="677" loading="lazy" alt="Two eight-seat chairs in the Zinsbergbahn station, one with an open bubble and one with a closed bubble">
+      <div><h3>Bubbles that protect your guests</h3><p>Under a closed bubble, guests do not get cold on the way up and are not afraid of normal wind. The lift does not stop for extreme cold, and it keeps running up to 45 mph (72 km/h) of wind instead of 40 mph (64 km/h).</p><p>Open and close bubbles and bars in the lift window under Operations, or let the bubbles follow the weather: open in sunshine, closed in snow, strong wind and deep cold. In automatic mode, empty chairs also ride down with raised bars. If you allow downloading, the bars stay down.</p></div>
+    </div>
+    <div class="pair">
+      <img src="img/towers.jpg" width="1352" height="760" loading="lazy" alt="A tower above a snowy forest with a white cabin and a chair on the rope">
+      <div><h3>Towers where you want them</h3><p>Click a tower to change its height, move it along the rope, add another one or take it away. Leave enough height, because very low towers pull cabins through the snow.</p></div>
+    </div>
+  </div>
+</section>
+
+<figure class="wide"><img src="img/ingame.jpg" width="2000" height="719" loading="lazy" alt="Two eight-seat stations side by side on a snowy slope between trees, one with open green gates and one with closed red gates"><figcaption class="in">The 8 CLD/B and the Aualmbahn next to each other. One runs clockwise, the other counterclockwise.</figcaption></figure>
+<div class="in duo">
+  <figure><img src="img/aualm_game.jpg" width="1400" height="858" loading="lazy" alt="An eight-seat station with curved windows, a control house, gates and a net fence for the queue"><figcaption>Boarding at 90 degrees, from a cross conveyor belt with gates.</figcaption></figure>
+  <figure><img src="img/osthang_game.jpg" width="1208" height="724" loading="lazy" alt="Eight-seat chairs with blue and yellow stripes turning under the white station of the Osthangbahn"><figcaption>The Osthangbahn has blue and yellow benches.</figcaption></figure>
+</div>
+
+<section class="more"><div class="in cols">
+  <h2>And also</h2>
+  <dl><div><dt>Two kinds of carrier on one rope</dt><dd>On the Zinsbergbahn, one cabin is followed by three chairs. Skiers take the chairs from the belt, and the gates stay closed when a cabin comes.</dd></div><div><dt>Everything turns</dt><dd>The rope runs, and the rollers on the towers and the big wheels in the stations turn with it. When the lift stops, they stop too.</dd></div><div><dt>Empty ropes at night</dt><dd>After closing time, or when you close a lift yourself, chairs and cabins leave the rope once the last guest has got off. They are back when it opens.</dd></div><div><dt>Queues that fit the lift</dt><dd>Belt posts for the gondolas, orange net fences for the chairlifts and steel barriers for the combined lift.</dd></div><div><dt>Stations stay clear of snow</dt><dd>The lift crew starts to dig earlier and clears a wider strip around the station.</dd></div><div><dt>No swinging in the station</dt><dd>Chairs and cabins sway in the wind on the line, but hang still where guests get on and off.</dd></div><div><dt>Live speed</dt><dd>The lift window shows how fast the lift is running right now.</dd></div><div><dt>Full or Lite graphics</dt><dd>One switch in the lift window makes all lifts of this mod lighter for slower computers.</dd></div></dl>
+</div></section>
+
+<section class="inst" id="install">
+  <div class="in cols">
+    <div><h2>Install</h2><p class="lead">You need Z's Mod Manager. It loads the mod into the game and keeps it up to date.</p><p class="lead"><b>Pending review:</b> this page already shows version 0.13.0. Until it is approved, the mod manager installs version 0.2.3, which has the older models and fewer features.</p><p><a class="btn inv" href="https://mods.bigz.studio/">Open mods.bigz.studio</a></p></div>
+    <ol>
+      <li><b>Get the mod manager.</b> Close the game, download Z's Mod Manager and run the installer.</li>
+      <li><b>Add Detachable Ropeways.</b> Search for it in the mod manager and install it.</li>
+      <li><b>Start the game from the mod manager.</b> The new lifts are in the build menu under Lifts.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="help" id="help">
+  <div class="in cols">
+    <div><h2>Help</h2><p class="lead">Something not working? Start here. If you are still stuck, write to me on Discord.</p></div>
+    <div><details><summary>Which game version do I need?</summary><p>The mod is made for Ski-E-O! build CL10101 on Windows. If a game update changes something the mod relies on, that part switches itself off and writes a note into the log. I have only tested the regular edition of the game. If you play another edition or a beta build, please tell me when you report a problem.</p></details><details><summary>My game crashes. What should I send you?</summary><p>Your mod version, your game version and edition, the other mods you use and the file UE4SS.log. It helps a lot if you try once with only Detachable Ropeways switched on. You find the log in the game folder under SkiResortSimulator\Binaries\Win64\ue4ss.</p></details><details><summary>Can I add it to a resort I already have?</summary><p>Yes. Make a backup of your save first. When an update changes the shape of a station, rebuild that lift or move one of its stations once, so the towers are set again.</p></details><details><summary>My lift has no chairs. Is that a bug?</summary><p>Probably not. When a lift is closed, by its hours or by you, the chairs and cabins leave the rope once the last guest has got off. They are back when the lift opens. In a storm or a breakdown they stay on the rope.</p></details><details><summary>The game stutters next to big stations.</summary><p>Open any lift of this mod and switch Graphics to Lite. It applies to all of them: rollers and gates stand still, only the stations still cast shadows, and chairs and small parts disappear in the far distance.</p></details><details><summary>Why do some lifts look simpler?</summary><p>I am rebuilding all lifts one after another. The ones marked &quot;Rework coming&quot; work just the same, they only have the older model.</p></details><details><summary>How is the mod made?</summary><p>It is a hobby project. The models, the code and this page were made with a lot of help from an AI assistant.</p></details></div>
+  </div>
+</section>
+
+<section class="next">
+  <div class="in cols">
+    <div><h2>What comes next</h2></div>
+    <div><p>Four lifts still wait for their new models: the 6SK, the 8SK, the 3S and the Hartkaiserbahn.</p><p>When those are done, I want to build garages, so chairs and cabins have a place to park at night.</p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="in">
+    <p><b>Detachable Ropeways</b> is a free, private fan project without ads. It is not connected to the makers of Ski-E-O!, to any ropeway manufacturer or to any ski resort. Lift names point to the real lifts that inspired the models.</p>
+    <p>The pictures of single chairs and cabins are renders of the models in the mod. All other pictures are screenshots from the game. The page sets no cookies and loads nothing from other servers.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
